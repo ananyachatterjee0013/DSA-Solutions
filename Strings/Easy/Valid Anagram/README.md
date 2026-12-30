@@ -7,7 +7,7 @@
 | **Language** | python3 |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/valid-anagram/) |
-| **Runtime** | 899 ms |
+| **Runtime** | 21 ms |
 | **Memory** | 20.1 MB |
 
 ## Approach
