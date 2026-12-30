@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
+
+## Digit Manipulation
+- [Add to Array-Form of Integer](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer) - *Easy*
