@@ -22,13 +22,11 @@ Logic:
 •⁠  ⁠Return ⁠ False ⁠ if a character is missing or its frequency is insufficient.
 •⁠  ⁠If all characters match, return ⁠ True ⁠.
 
-Code:
 
-⁠ 
-        if len(s) != len(t):
-            return False
 
         count = {}
+		if len(s)!=len(t):
+		    return False
 
         for char in s:
             count[char] = count.get(char, 0) + 1
