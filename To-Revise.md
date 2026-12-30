@@ -6,3 +6,4 @@ Check these off as you review them!
 - [ ] **Remove Element** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Element)
 - [ ] **Add to Array-Form of Integer** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer)
 - [ ] **Length of Last Word** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Length%20of%20Last%20Word)
+- [ ] **Valid Anagram** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Valid%20Anagram)
