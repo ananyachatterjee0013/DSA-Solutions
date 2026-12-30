@@ -15,6 +15,7 @@ All solved problems organized by pattern/category.
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 
 ## Digit Manipulation
+- [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
 - [Add to Array-Form of Integer](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer) - *Easy*
 
 ## Strings
