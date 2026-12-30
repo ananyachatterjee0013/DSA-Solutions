@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
+
+## Uncategorized
+- [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
