@@ -7,3 +7,4 @@ Check these off as you review them!
 - [ ] **Add to Array-Form of Integer** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer)
 - [ ] **Length of Last Word** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Length%20of%20Last%20Word)
 - [ ] **Valid Anagram** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Valid%20Anagram)
+- [ ] **Kth Distinct String in an Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array)
