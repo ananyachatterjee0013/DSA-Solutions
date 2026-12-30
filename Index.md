@@ -11,6 +11,7 @@ All solved problems organized by pattern/category.
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 
 ## Uncategorized
+- [Pow(x, n)](./LeetCode/Medium/Powx%20n) - *Medium*
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 
 ## Digit Manipulation
