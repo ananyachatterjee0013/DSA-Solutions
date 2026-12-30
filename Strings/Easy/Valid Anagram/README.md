@@ -25,8 +25,8 @@ Logic:
 
 
         count = {}
-    if len(s)!=len(t):
-		return False
+        if len(s)!=len(t):
+		     return False
 
         for char in s:
             count[char] = count.get(char, 0) + 1
