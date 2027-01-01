@@ -24,3 +24,6 @@ All solved problems organized by pattern/category.
 - [Valid Anagram](./LeetCode/Easy/Valid%20Anagram) - *Easy*
 - [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
 - [Find the Index of the First Occurrence in a String](./LeetCode/Easy/Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String) - *Easy*
+
+## Hash Maps
+- [Ransom Note](./LeetCode/Easy/Ransom%20Note) - *Easy*
