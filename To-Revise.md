@@ -12,3 +12,4 @@ Check these off as you review them!
 - [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
 - [ ] **Ransom Note** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Ransom%20Note)
 - [ ] **Reverse String** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Reverse%20String)
+- [ ] **Reverse Vowels of a String** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Reverse%20Vowels%20of%20a%20String)
