@@ -10,3 +10,4 @@ Check these off as you review them!
 - [ ] **Kth Distinct String in an Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array)
 - [ ] **Palindrome Number** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Palindrome%20Number)
 - [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
+- [ ] **Ransom Note** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Ransom%20Note)
